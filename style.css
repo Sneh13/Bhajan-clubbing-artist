@@ -123,3 +123,7 @@ body{background:var(--ivory);color:var(--deep)}
 @media(max-width:520px){.brand{gap:7px}.brand-title{font-size:9px;letter-spacing:.45px}.brand-title small{font-size:9px}}
 @media(max-width:850px){.hero{align-items:flex-start;min-height:100svh}.hero-content{margin-top:0;padding-top:190px;padding-bottom:55px}}
 @media(max-width:520px){.hero-content{padding-top:190px;padding-bottom:48px}}
+
+/* Mobile hero: keep the eyebrow fully below the fixed site header */
+@media(max-width:850px){.hero-content{padding-top:225px!important}}
+@media(max-width:520px){.hero-content{padding-top:225px!important}}
