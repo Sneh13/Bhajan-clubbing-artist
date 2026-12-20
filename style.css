@@ -102,3 +102,10 @@ body{background:var(--ivory);color:var(--deep)}
 .header-community:hover{background:var(--saffron);color:#fff}
 @media(max-width:850px){.nav{background:var(--ivory);border-bottom-color:rgba(57,39,29,.13)}.brand img{width:58px!important;height:58px!important}}
 @media(max-width:520px){.brand img{width:56px!important;height:56px!important}.hero-overlay{background:linear-gradient(90deg,rgba(47,30,20,.92),rgba(57,39,29,.43)),linear-gradient(0deg,rgba(47,30,20,.65),transparent)}.header-actions{gap:12px}.header-community{padding:9px 11px;font-size:9px;letter-spacing:.7px}.menu-btn{font-size:25px}}
+
+
+/* Community CTA below the main hero actions */
+.hero-community-cta{margin-top:14px;display:flex;justify-content:flex-start}
+.btn-community{background:rgba(251,245,234,.10);border:1px solid #D99A3D;color:#F8EBDD!important;min-height:48px}
+.btn-community:hover{background:#D99A3D;color:#39271D!important}
+@media(max-width:520px){.hero-community-cta .btn{width:100%;font-size:11px;letter-spacing:1.3px}.hero-actions{margin-top:22px}}
