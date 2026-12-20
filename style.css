@@ -109,3 +109,9 @@ body{background:var(--ivory);color:var(--deep)}
 .btn-community{background:rgba(251,245,234,.10);border:1px solid #D99A3D;color:#F8EBDD!important;min-height:48px}
 .btn-community:hover{background:#D99A3D;color:#39271D!important}
 @media(max-width:520px){.hero-community-cta .btn{width:100%;font-size:11px;letter-spacing:1.3px}.hero-actions{margin-top:22px}}
+
+
+/* Prevent fixed header from covering the hero content */
+.hero-content{padding-top:145px;padding-bottom:55px}
+@media(max-width:850px){.hero-content{padding-top:165px;padding-bottom:55px}}
+@media(max-width:520px){.hero-content{padding-top:175px;padding-bottom:48px}}
