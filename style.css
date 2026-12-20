@@ -137,3 +137,10 @@ body{background:var(--ivory);color:var(--deep)}
 .artist-intro{max-width:570px;margin:0!important;font-size:17px!important}
 @media(max-width:850px){.hero-content{padding-top:225px!important;padding-bottom:55px!important}.artist-hero-title{font-size:clamp(44px,12vw,72px)!important;line-height:1.02!important;letter-spacing:-1.5px!important}}
 @media(max-width:520px){.hero-content{padding-top:225px!important}.artist-hero-title{font-size:clamp(40px,11.5vw,60px)!important}.artist-byline{font-size:16px!important;margin-bottom:18px!important}.artist-intro{font-size:15px!important}}
+
+/* Make the community call-to-action clearly visible on the hero image */
+.hero-community-cta{margin-top:16px!important}
+.hero-community-cta .btn-community{background:#D47725!important;border:1px solid #E6A14B!important;color:#FFF9F0!important;-webkit-text-fill-color:#FFF9F0!important;font-weight:800!important;opacity:1!important;box-shadow:0 7px 22px rgba(0,0,0,.22);text-shadow:0 1px 1px rgba(0,0,0,.12)}
+.hero-community-cta .btn-community span{color:#FFF9F0!important;-webkit-text-fill-color:#FFF9F0!important}
+.hero-community-cta .btn-community:hover{background:#B95D1D!important;border-color:#B95D1D!important}
+@media(max-width:520px){.hero-community-cta .btn-community{min-height:54px;font-size:11px!important;letter-spacing:1px!important}}
