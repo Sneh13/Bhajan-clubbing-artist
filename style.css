@@ -115,3 +115,11 @@ body{background:var(--ivory);color:var(--deep)}
 .hero-content{padding-top:145px;padding-bottom:55px}
 @media(max-width:850px){.hero-content{padding-top:165px;padding-bottom:55px}}
 @media(max-width:520px){.hero-content{padding-top:175px;padding-bottom:48px}}
+
+
+/* Brand lockup and prevent hero heading from clipping below fixed header */
+.brand-title{display:flex;flex-direction:column;color:#39271D;font-size:12px;font-weight:800;letter-spacing:1px;line-height:1.25;white-space:nowrap}
+.brand-title small{font-size:10px;font-weight:500;letter-spacing:.5px;color:#A94F25;margin-top:3px}
+@media(max-width:520px){.brand{gap:7px}.brand-title{font-size:9px;letter-spacing:.45px}.brand-title small{font-size:9px}}
+@media(max-width:850px){.hero{align-items:flex-start;min-height:100svh}.hero-content{margin-top:0;padding-top:190px;padding-bottom:55px}}
+@media(max-width:520px){.hero-content{padding-top:190px;padding-bottom:48px}}
